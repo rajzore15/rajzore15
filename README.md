@@ -25,7 +25,6 @@ Location : Maharashtra, India 🇮🇳
 Focus    : Web Development & Problem Solving
 
 Currently:
-  ✅ Learning React.js deeply
   ✅ Practicing Java DSA
   ✅ Building real-world projects
 
@@ -35,7 +34,6 @@ Goals:
   🎯 Build something people actually use
 
 Fun Facts:
-  ☕ Coffee + Code = My Superpower
   🎮 I debug better at midnight
   💡 I google things 100x a day (like every dev!)
 ```
@@ -78,22 +76,6 @@ Fun Facts:
 </table>
 
 </div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| 🔥 Project | 💡 About | 🛠️ Stack | 🔗 Link |
-|:---:|:---:|:---:|:---:|
-| 🌐 **Portfolio Website** | My personal dev portfolio | HTML · CSS · JS | [View →](https://github.com/rajzore15) |
-| ⚛️ **React App** | Dynamic interactive web app | React · JS · CSS | [View →](https://github.com/rajzore15) |
-| 🐍 **Python Project** | Automation & scripting | Python | [View →](https://github.com/rajzore15) |
-| ☕ **Java App** | Console-based Java project | Java · OOP | [View →](https://github.com/rajzore15) |
-
-> 🛠️ *Update these links with your actual repo URLs!*
-
 </div>
 
 ---
