@@ -20,7 +20,7 @@
 
 ```yaml
 Name     : Raj Zore
-Role     : CS & IT Student
+Role     : CSE Student
 Location : Maharashtra, India 🇮🇳
 Focus    : Web Development & Problem Solving
 
